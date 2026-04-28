@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "name": "Pijama de Nube",
+    "price": 29.99,
+    "category": "Pijama",
+    "description": "Set suave de camiseta y pantalon para noches comodas.",
+    "image": "https://img.ltwebstatic.com/images3_pi/2021/09/27/16327122772a138d04a8e3c670da936efc4694101f_thumbnail_720x.webp",
+    "colors": [
+      { "name": "Gris", "hex": "#5e5e5e", "image": "https://img.ltwebstatic.com/images3_pi/2021/09/27/16327122772a138d04a8e3c670da936efc4694101f_thumbnail_720x.webp" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Pijama de Estrellas",
+    "price": 34.5,
+    "category": "Pijama",
+    "description": "Tela fresca con estampado delicado para descansar mejor.",
+    "image": "https://dcdn-us.mitiendanube.com/stores/003/283/201/products/img_9474-0078f94eacdc2ec3ab17733619442992-480-0.webp",
+    "colors": [
+      { "name": "Rosa", "hex": "#E85AA6", "image": "https://dcdn-us.mitiendanube.com/stores/003/283/201/products/img_9474-0078f94eacdc2ec3ab17733619442992-480-0.webp" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Bata Suave",
+    "price": 26.0,
+    "category": "Bata",
+    "description": "Bata ligera ideal para tus rutinas de mañana y noche.",
+    "image": "https://images-na.ssl-images-amazon.com/images/I/71OmPu1bLbL._AC_UL600_SR600,600_.jpg",
+    "colors": [
+      { "name": "Celeste", "hex": "#51d1f6", "image": "https://images-na.ssl-images-amazon.com/images/I/71OmPu1bLbL._AC_UL600_SR600,600_.jpg" },
+      { "name": "Rosado claro", "hex": "#FFB5C0", "image": "https://m.media-amazon.com/images/I/718gcY9r3kL.jpg" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Pijama Lavanda",
+    "price": 39.99,
+    "category": "Pijama",
+    "description": "Conjunto termico suave para clima fresco.",
+    "image": "https://bestiadurmiente.com/cdn/shop/files/BD01-LAVANDA-FRENTE-Holly-Gray_Backdrop_61b2a08a-286d-49c0-b57b-6b58e5fbedc3_900x.jpg?v=1755365584",
+    "colors": [
+      { "name": "Lavanda", "hex": "#9B6FE0", "image": "https://bestiadurmiente.com/cdn/shop/files/BD01-LAVANDA-FRENTE-Holly-Gray_Backdrop_61b2a08a-286d-49c0-b57b-6b58e5fbedc3_900x.jpg?v=1755365584" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Pijama Satin Dream",
+    "price": 45.99,
+    "category": "Pijama",
+    "description": "Acabado satinado elegante y comodo para descansar.",
+    "image": "https://static.dafiti.com.co/p/provocame-6908-5014942-1-zoom.jpg",
+    "colors": [
+      { "name": "Azul", "hex": "#0028B3", "image": "https://static.dafiti.com.co/p/provocame-6908-5014942-1-zoom.jpg" },
+      { "name": "negro", "hex": "#000000", "image": "https://static.dafiti.com.co/p/provocame-7085-9337812-4-zoom.jpg" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Set Familiar Dulce Sueño",
+    "price": 59.9,
+    "category": "Set",
+    "description": "Pack de pijamas combinadas para compartir en familia.",
+    "image": "https://down-co.img.susercontent.com/file/sg-11134201-821ep-mh0kr15ylyiydc_tn.webp",
+    "colors": [
+      { "name": "Multicolor", "hex": "#5b5b5b", "image": "https://down-co.img.susercontent.com/file/sg-11134201-821ep-mh0kr15ylyiydc_tn.webp" }
+    ]
+  }
+]
